@@ -13,9 +13,9 @@ automatically; do not edit it by hand.
 Summary
 ================================================================================
 
-90 third-party packages:
+92 third-party packages:
 
-  - Apache-2.0: 41
+  - Apache-2.0: 43
   - MIT: 26
   - BSD-3-Clause: 21
   - BSD-2-Clause: 1
@@ -106,10 +106,12 @@ Dependencies
 | `k8s.io/apimachinery/pkg` | v0.36.2 | Apache-2.0 | https://pkg.go.dev/k8s.io/apimachinery@v0.36.2?tab=licenses |
 | `k8s.io/apimachinery/third_party/forked/golang` | v0.36.2 | BSD-3-Clause | https://pkg.go.dev/k8s.io/apimachinery@v0.36.2?tab=licenses |
 | `k8s.io/client-go` | v1.5.2 | Apache-2.0 | https://pkg.go.dev/k8s.io/client-go@v1.5.2?tab=licenses |
+| `k8s.io/dynamic-resource-allocation` | v0.35.4 | Apache-2.0 | https://pkg.go.dev/k8s.io/dynamic-resource-allocation@v0.35.4?tab=licenses |
 | `k8s.io/klog/v2` | v2.140.0 | Apache-2.0 | https://pkg.go.dev/k8s.io/klog/v2@v2.140.0?tab=licenses |
 | `k8s.io/kube-openapi/pkg` | v0.0.0-20260317180543-43fb72c5454a | Apache-2.0 | https://pkg.go.dev/k8s.io/kube-openapi@v0.0.0-20260317180543-43fb72c5454a?tab=licenses |
 | `k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json` | v0.0.0-20260317180543-43fb72c5454a | BSD-3-Clause | https://pkg.go.dev/k8s.io/kube-openapi@v0.0.0-20260317180543-43fb72c5454a?tab=licenses |
 | `k8s.io/kube-openapi/pkg/validation/spec` | v0.0.0-20260317180543-43fb72c5454a | Apache-2.0 | https://pkg.go.dev/k8s.io/kube-openapi@v0.0.0-20260317180543-43fb72c5454a?tab=licenses |
+| `k8s.io/kubernetes/pkg/apis` | v1.35.4 | Apache-2.0 | https://pkg.go.dev/k8s.io/kubernetes@v1.35.4?tab=licenses |
 | `k8s.io/utils` | v0.0.0-20260319190234-28399d86e0b5 | Apache-2.0 | https://pkg.go.dev/k8s.io/utils@v0.0.0-20260319190234-28399d86e0b5?tab=licenses |
 | `k8s.io/utils/internal/third_party/forked/golang` | v0.0.0-20260319190234-28399d86e0b5 | BSD-3-Clause | https://pkg.go.dev/k8s.io/utils@v0.0.0-20260319190234-28399d86e0b5?tab=licenses |
 | `sigs.k8s.io/controller-runtime` | v0.23.3 | Apache-2.0 | https://pkg.go.dev/sigs.k8s.io/controller-runtime@v0.23.3?tab=licenses |
@@ -352,6 +354,10 @@ Applies to:
   - go.yaml.in/yaml/v2
   - sigs.k8s.io/controller-runtime
   - sigs.k8s.io/structured-merge-diff/v6
+
+[Reproduced verbatim from upstream. This file itself contains unfilled license
+template fields (for example <COPYRIGHT HOLDER>). They are left exactly as the
+copyright holder published them: a third-party license text must not be edited.]
 --------------------------------------------------------------------------------
 
                                  Apache License
@@ -771,8 +777,10 @@ Applies to:
   - k8s.io/apiextensions-apiserver/pkg/apis/apiextensions
   - k8s.io/apimachinery/pkg
   - k8s.io/client-go
+  - k8s.io/dynamic-resource-allocation
   - k8s.io/kube-openapi/pkg
   - k8s.io/kube-openapi/pkg/validation/spec
+  - k8s.io/kubernetes/pkg/apis
   - k8s.io/utils
 --------------------------------------------------------------------------------
 
@@ -1882,6 +1890,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 --------------------------------------------------------------------------------
 Applies to:
   - gomodules.xyz/jsonpatch/v2
+
+[Reproduced verbatim from upstream. This file itself contains unfilled license
+template fields (for example <COPYRIGHT HOLDER>). They are left exactly as the
+copyright holder published them: a third-party license text must not be edited.]
 --------------------------------------------------------------------------------
 
                                  Apache License
@@ -2433,6 +2445,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 --------------------------------------------------------------------------------
 Applies to:
   - sigs.k8s.io/json
+
+[Reproduced verbatim from upstream. This file itself contains unfilled license
+template fields (for example <COPYRIGHT HOLDER>). They are left exactly as the
+copyright holder published them: a third-party license text must not be edited.]
 --------------------------------------------------------------------------------
 
 Files other than internal/golang/* licensed under:
@@ -2885,6 +2901,10 @@ Applies to:
 --------------------------------------------------------------------------------
 Applies to:
   - sigs.k8s.io/yaml
+
+[Reproduced verbatim from upstream. This file itself contains unfilled license
+template fields (for example <COPYRIGHT HOLDER>). They are left exactly as the
+copyright holder published them: a third-party license text must not be edited.]
 --------------------------------------------------------------------------------
 
 The MIT License (MIT)
